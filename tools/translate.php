@@ -11,7 +11,7 @@
  *
  * Installation de YAML PARSER
  *
- * sudo apt-get install php5-dev libyaml-dev
+ * sudo apt-get install php-dev libyaml-dev
  * sudo pecl install yaml
  */
 error_reporting(E_ALL);
