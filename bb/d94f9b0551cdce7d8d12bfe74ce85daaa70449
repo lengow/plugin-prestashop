@@ -1,0 +1,19 @@
+tools/translate.php
+  s_aaa3631653cf4b::t_3f412854eea7df 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bbd94f9b0551cdce7d8d12bfe74ce85daaa70449",
+  "prompts": {},
+  "sessions": {
+    "s_aaa3631653cf4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "58b01c73-fc23-442d-94d6-6b581dcfd5de",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Arnaud Hours <arnaud.hours@lengow.com>"
+    }
+  }
+}
