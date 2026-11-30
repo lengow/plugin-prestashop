@@ -1,0 +1,19 @@
+README.md
+  s_aaa3631653cf4b::t_3a86f9075a0454 64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9a9fbfdad5876c677a3b6f188a2fae00507285ae",
+  "prompts": {},
+  "sessions": {
+    "s_aaa3631653cf4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "58b01c73-fc23-442d-94d6-6b581dcfd5de",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Arnaud Hours <arnaud.hours@lengow.com>"
+    }
+  }
+}
