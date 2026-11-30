@@ -1,7 +1,7 @@
 # Lengow for PrestaShop
 
-- **Requires at least:** 1.7.7
-- **Tested up to:** 8.1.7
+- **Requires at least:** 1.7.8
+- **Tested up to:** 8.2.3
 - **Requires PHP:** 7.4
 - **Stable tag:** 3.11.6 <!-- x-release-please-version -->
 - **License:** Apache-2.0
@@ -35,7 +35,7 @@ Follow the instruction below if you want to install Lengow for PrestaShop using 
 
     git clone git@github.com:lengow/plugin-prestashop.git lengow
 
-In case you wish to contribute to the plugin, fork the `dev` branch rather than cloning it, and create a pull request via Github. For further information please read the section "Become a contributor" of this document.
+In case you wish to contribute to the plugin, fork the repository rather than cloning it, and create a pull request via GitHub. For further information please read the section "Become a contributor" of this document.
 
 2.) Set the correct directory permissions:
 
@@ -61,10 +61,10 @@ To make a support request to Lengow, use [our helpdesk](https://help.lengow.com/
 
 ## Become a contributor
 
-Lengow for PrestaShop is available under license (Apache-2.0). If you want to contribute code (features or bugfixes), you have to create a pull request via Github and include valid license information.
+Lengow for PrestaShop is available under license (Apache-2.0). If you want to contribute code (features or bugfixes), you have to create a pull request via GitHub and include valid license information.
 
-The `master` branch contains the latest stable version of the plugin. The `dev` branch contains the version under development.
-All Pull requests must be made on the `dev` branch and must be validated by reviewers working at Lengow.
+The `main` branch contains the 4.x version of the plugin, for PrestaShop 8 and 9. The `3.x` branch contains the legacy 3.x version, for PrestaShop 1.7.8 to 8.
+All pull requests must target one of these branches and must be validated by reviewers working at Lengow.
 
 By default, the plugin is made to work on our production environment (my.lengow.io).
 The environment can be changed to pre-production (my.lengow.net) in the settings of this module, after active debug mode option.
@@ -75,7 +75,7 @@ Translations in the plugin are managed via a key system and associated yaml file
 
 Start by installing Yaml Parser:
 
-    sudo apt-get install php5-dev libyaml-dev
+    sudo apt-get install php-dev libyaml-dev
     sudo pecl install yaml
 
 To translate the project, use specific key in php code and modify the *.yml files in the directory: `lengow/translations/yml/`
@@ -88,4 +88,4 @@ The plugin is translated into English, French, Spanish and Italian.
 
 ## Changelog
 
-The changelog and all available commits are located under [CHANGELOG](CHANGELOG).
+The changelog and all available commits are located under [CHANGELOG](CHANGELOG.md).

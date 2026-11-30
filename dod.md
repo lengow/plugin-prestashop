@@ -2,8 +2,8 @@
 
 ## Liste des critères  ##
 	
-* Recetter sa feature sur les versions 1.6 et 1.7 :
-* Coder en respectant la version de PHP 5.5 :
+* Recetter sa feature sur les versions 1.7.8 à 8.x :
+* Coder en respectant la version de PHP 7.4 :
 * Pas de modification de comportement de fonction :
 * Principe SOLID (au moins le S) :
 * Coding Style (PSR2) :
@@ -11,7 +11,7 @@
 * Documentation Phpdoc au niveau du code :
 * Mise en place de log :
 * Mise en place de traductions :
-* Mettre à jour le changelog :
+* Message de commit au format Conventional Commits :
 * Mettre à jour Confluence :
 * Documentation fonctionnelle sur confluence si feature :
 * Listing du bug sur confluence si hotfix :
@@ -19,10 +19,10 @@
  	
 ## Explication des critères ##
 
-### Recetter sa feature sur les versions 1.6 et 1.7 ###
+### Recetter sa feature sur les versions 1.7.8 à 8.x ###
 Tester son développement sur toutes les versions compatibles avec le module
 
-### Coder en respectant la version de PHP 5.5 ###
+### Coder en respectant la version de PHP 7.4 ###
 Coder en respectant tous les standards de la version de PHP requise
 
 ### Pas de modification de comportement de fonction ###
@@ -48,8 +48,8 @@ Indiquer si un log de maintenance a été mit en place dans le module
 ### Mise en place de traductions ###
 Indiquer si une traduction a été mit en place dans le module pour la transférer sur Transifex
 
-### Mettre à jour le changelog ###
-Renseigner le changelog du module avec les identifiants "Feature:" ou "Bugfix:" en fonction du développement réalisé
+### Message de commit au format Conventional Commits ###
+Le changelog est généré par release-please à partir des messages de commit : utiliser `type(scope): [TICKET-123] message`, avec le type `feat`, `fix`, `refactor` ou `misc` (voir `.github/release-please-config.json`)
 
 ### Mettre à jour Confluence ###
 Renseigner le changelog dans Confluence :
