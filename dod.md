@@ -6,12 +6,12 @@
 * Coder en respectant la version de PHP 8.1 :
 * Pas de modification de comportement de fonction :
 * Principe SOLID (au moins le S) :
-* Coding Style (PSR2) :
+* Coding Style (PHP-CS-Fixer) :
 * Vérification du PrestaShop validator :
 * Documentation Phpdoc au niveau du code :
 * Mise en place de log :
 * Mise en place de traductions :
-* Mettre à jour le changelog :
+* Message de commit au format Conventional Commits :
 * Mettre à jour Confluence :
 * Documentation fonctionnelle sur confluence si feature :
 * Listing du bug sur confluence si hotfix :
@@ -32,8 +32,8 @@ Attention à ne pas modifier le comportement des fonctions déjà présentes
 * http://afsy.fr/avent/2013/02-principes-stupid-solid-poo
 * https://fr.wikipedia.org/wiki/SOLID_(informatique)
 
-### Coding Style (PSR2) ###
-* http://www.php-fig.org/psr/psr-2/
+### Coding Style (PHP-CS-Fixer) ###
+Respecter la configuration `.php-cs-fixer.dist.php` (règles `@Symfony`)
 
 ### Vérification du PrestaShop validator ###
 * https://validator.prestashop.com/
@@ -48,8 +48,8 @@ Indiquer si un log de maintenance a été mit en place dans le module
 ### Mise en place de traductions ###
 Indiquer si une traduction a été mit en place dans le module pour la transférer sur Transifex
 
-### Mettre à jour le changelog ###
-Renseigner le changelog du module avec les identifiants "Feature:" ou "Bugfix:" en fonction du développement réalisé
+### Message de commit au format Conventional Commits ###
+Le changelog est généré par release-please à partir des messages de commit : utiliser `type(scope): [TICKET-123] message`, avec le type `feat`, `fix`, `refactor` ou `misc` (voir `.github/release-please-config.json`)
 
 ### Mettre à jour Confluence ###
 Renseigner le changelog dans Confluence :
