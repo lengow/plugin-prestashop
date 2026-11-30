@@ -1,6 +1,15 @@
 # Changelog
 
 
+## [3.11.7](https://github.com/lengow/plugin-prestashop/compare/v3.11.6...v3.11.7) (2026-11-30)
+
+
+### Bug Fixes
+
+* **cancel:** [PCMT-2070] send optional-line cancellations once per order ([#186](https://github.com/lengow/plugin-prestashop/issues/186)) ([b7c3db8](https://github.com/lengow/plugin-prestashop/commit/b7c3db893268a048642bdf88820f545b7bb09387))
+* **import:** [PCMT-2055] import orders with product combinations on PrestaShop 8 ([#190](https://github.com/lengow/plugin-prestashop/issues/190)) ([48cac4e](https://github.com/lengow/plugin-prestashop/commit/48cac4e5063495952ccfa015d764ed710528b1c2))
+* **shipping:** [PCMT-2038] save the return tracking number and return carrier ([#182](https://github.com/lengow/plugin-prestashop/issues/182)) ([324a0af](https://github.com/lengow/plugin-prestashop/commit/324a0af630738b05cd7e561755cb76e26951b05f))
+
 ## [3.11.6](https://github.com/lengow/plugin-prestashop/compare/v3.11.5...v3.11.6) (2026-11-16)
 
 
