@@ -136,14 +136,10 @@ class LengowCart extends Cart
             }
         }
         // if we have a product combination, the minimal quantity is set with the one of this combination
+        // read it from the combination itself: Attribute (PrestaShop < 8) and ProductAttribute (PrestaShop >= 8)
+        // do not exist in every supported version
         if (!empty($idProductAttribute)) {
-            $version = defined('_PS_VERSION_') ? _PS_VERSION_ : '';
-            // for PrestaShop 8.0 and higher
-            if (version_compare($version, '8.0.0.0', '>=') && !isset($skipAvailabilityCheckOutOfStock)) {
-                $minimalQuantity = (int) ProductAttribute::getAttributeMinimalQty($idProductAttribute);
-            } else {
-                $minimalQuantity = (int) Attribute::getAttributeMinimalQty($idProductAttribute);
-            }
+            $minimalQuantity = (int) $combination->minimal_quantity;
         } else {
             $minimalQuantity = (int) $product->minimal_quantity;
         }
