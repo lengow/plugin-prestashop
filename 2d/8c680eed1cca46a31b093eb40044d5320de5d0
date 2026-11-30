@@ -1,0 +1,28 @@
+dod.md
+  s_aaa3631653cf4b::t_92f6b94dea6443 5-6
+  s_aaa3631653cf4b::t_7cb1adddd65301 51-52
+  s_aaa3631653cf4b::t_d575c4746742e0 14
+  s_aaa3631653cf4b::t_3a021acb4573e2 22,25
+README.md
+  s_aaa3631653cf4b::t_b75f79a508a93e 78
+  s_aaa3631653cf4b::t_05a15f6fce341c 3-4
+  s_aaa3631653cf4b::t_f194fec7597f4e 38
+  s_aaa3631653cf4b::t_296a67f6a6e6e5 91
+  s_aaa3631653cf4b::t_cc8e6f69094a90 66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2d8c680eed1cca46a31b093eb40044d5320de5d0",
+  "prompts": {},
+  "sessions": {
+    "s_aaa3631653cf4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "58b01c73-fc23-442d-94d6-6b581dcfd5de",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Arnaud Hours <arnaud.hours@lengow.com>"
+    }
+  }
+}
