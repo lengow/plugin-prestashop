@@ -1,0 +1,21 @@
+README.md
+  s_aaa3631653cf4b::t_b5c8a29a092b27 64
+tools/translate.php
+  s_aaa3631653cf4b::t_778e5ded4126e9 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "358d401c8c0f9f007f38f5c6c64e8af7d1dff2d3",
+  "prompts": {},
+  "sessions": {
+    "s_aaa3631653cf4b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "58b01c73-fc23-442d-94d6-6b581dcfd5de",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Arnaud Hours <arnaud.hours@lengow.com>"
+    }
+  }
+}
