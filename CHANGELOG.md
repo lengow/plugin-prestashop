@@ -1,6 +1,17 @@
 # Changelog
 
 
+## [4.3.5](https://github.com/lengow/plugin-prestashop/compare/v4.3.4...v4.3.5) (2026-11-30)
+
+
+### Bug Fixes
+
+* **cancel:** [PCMT-2070] send optional-line cancellations once per order ([#185](https://github.com/lengow/plugin-prestashop/issues/185)) ([d1794dd](https://github.com/lengow/plugin-prestashop/commit/d1794dd9e6c712a4cd0fc8d6aae5b2cd387a4bbc))
+* **import:** [PCMT-2055] import orders whose marketplace status is "0" ([#179](https://github.com/lengow/plugin-prestashop/issues/179)) ([ae9ad66](https://github.com/lengow/plugin-prestashop/commit/ae9ad66cb8baa66dd2f05a587d0a9f43b788f8f5))
+* **import:** [PCMT-2067] skip orders already imported by another shop ([#183](https://github.com/lengow/plugin-prestashop/issues/183)) ([bb874f0](https://github.com/lengow/plugin-prestashop/commit/bb874f000baf2029cfe3bcc8e45a82fe1d049802))
+* **orders:** [PCMT-2103] stop overriding the PrestaShop order actions template ([#187](https://github.com/lengow/plugin-prestashop/issues/187)) ([e617672](https://github.com/lengow/plugin-prestashop/commit/e61767254d357854f2a3bb1041ea5840ac5e6a8d))
+* **shipping:** [PCMT-2067] add an opt-in delay to send ship actions from the cron ([#184](https://github.com/lengow/plugin-prestashop/issues/184)) ([bc10828](https://github.com/lengow/plugin-prestashop/commit/bc10828cb3363bb9fca9ce621f212c2c1d72f85b))
+
 ## [4.3.4](https://github.com/lengow/plugin-prestashop/compare/v4.3.3...v4.3.4) (2026-11-09)
 
 
