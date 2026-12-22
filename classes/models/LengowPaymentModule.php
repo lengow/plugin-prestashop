@@ -151,6 +151,18 @@ class LengowPaymentModule extends PaymentModule
             }
         }
 
+        // a marketplace order is one order: never split it into one PrestaShop order per package
+        $packageCount = array_sum(array_map('count', $packageList));
+        $packageList = self::mergePackagesByAddress($packageList);
+        if ($packageCount > count($packageList)) {
+            LengowMain::log(
+                LengowLog::CODE_IMPORT,
+                LengowMain::setLogMessage('log.import.packages_merged', ['nb_package' => $packageCount]),
+                $logOutput,
+                $marketplaceSku
+            );
+        }
+
         CartRule::cleanCache();
 
         foreach ($packageList as $idAddress => $packageByAddress) {
@@ -460,6 +472,37 @@ class LengowPaymentModule extends PaymentModule
         }
 
         return $orderList;
+    }
+
+    /**
+     * Merge the packages of each delivery address into a single package
+     *
+     * PrestaShop splits a cart into several packages when its products share no carrier
+     * or come from different warehouses, and one order is created per package.
+     * A marketplace order is a single order: keep the first package (carrier, warehouse)
+     * and gather every product in it.
+     *
+     * @param array $packageList package list from Cart::getPackageList(), indexed by address then package
+     *
+     * @return array
+     */
+    public static function mergePackagesByAddress(array $packageList)
+    {
+        foreach ($packageList as $idAddress => $packagesByAddress) {
+            if (count($packagesByAddress) <= 1) {
+                continue;
+            }
+            $mergedPackage = reset($packagesByAddress);
+            $idFirstPackage = key($packagesByAddress);
+            $productList = [];
+            foreach ($packagesByAddress as $package) {
+                $productList[] = $package['product_list'];
+            }
+            $mergedPackage['product_list'] = array_merge(...$productList);
+            $packageList[$idAddress] = [$idFirstPackage => $mergedPackage];
+        }
+
+        return $packageList;
     }
 
     /**
