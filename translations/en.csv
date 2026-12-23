@@ -549,6 +549,7 @@ log.import.lengow_order_saved|order saved in Lengow orders table
 log.import.lengow_order_not_saved|WARNING ! Order could NOT be saved in Lengow orders table
 log.import.lengow_order_updated|order updated in Lengow orders table
 log.import.lengow_order_not_updated|WARNING ! Order could NOT be updated in Lengow orders table
+log.import.packages_merged|%{nb_package} packages merged into a single order
 log.import.lengow_order_line_saved|save order lines product: %{order_line_saved}
 log.import.lengow_order_line_not_saved|WARNING ! Order lines could NOT be saved in Lengow order lines table
 log.import.quantity_back_shipped_by_marketplace|adding quantity back to stock (order shipped by marketplace)
